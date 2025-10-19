@@ -62,7 +62,7 @@ ROOT_URLCONF = 'Psicosfa.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': ['C:\Psicosfa\Modulos\Academico\plantillas'],
+        'DIRS': [os.path.join(BASE_DIR, 'html')],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

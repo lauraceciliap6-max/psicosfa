@@ -1,0 +1,10 @@
+{% extends "index_doscentes.html" %}
+{% load static %}
+
+{% block content %}
+<div style="text-align: left;">
+    <h1>Bienvenido a PSICOSFA Profesor {{ request.session.nombre|upper  }}</h1>
+    <h4>Consulta todo sobre tus alumnos y comenta tus inquietides</h4>
+    <img src="../../../media/imagenesdecorativas/Logopsycosfa.jpg"  style="width: 400px; height: 400px;">
+    </div>
+{% endblock %}

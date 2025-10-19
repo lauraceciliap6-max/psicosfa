@@ -1,0 +1,122 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <!-- basic -->
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <!-- mobile metas -->
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+      <!-- site metas -->
+      <title>Medicina</title>
+      <meta name="keywords" content="">
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <!-- bootstrap css -->
+      <link rel="stylesheet" type="text/css" href="{% static 'css\bootstrap.min.css' %}">
+      <!-- style css -->
+      <link rel="stylesheet" type="text/css" href="{% static 'css\style.css' %}">
+      <!-- Responsive-->
+      <link rel="stylesheet" href="{% static 'css\responsive.css' %}">
+      <!-- fevicon -->
+      <link rel="icon" href="{% static 'images\fevicon.png' %}" type="image/gif" />
+      <!-- Scrollbar Custom CSS -->
+      <link rel="stylesheet" href="{% static 'css\jquery.mCustomScrollbar.min.css' %}">
+      <!-- Tweaks for older IEs-->
+      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+      <!-- owl stylesheets --> 
+      <link rel="stylesheet" href="{% static 'css\owl.carousel.min.css' %}">
+      <link rel="stylesheet" href="{% static 'css\owl.theme.default.min.css' %}">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+   </head>
+   <body>
+      <!-- header section start -->
+      <div class="header_section">
+         <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="footer_logo"><a href="index.html"><img src="{% static 'images\Logopsycosfa.jpg' %}" width="190dx" height="190dx" style="border-radius: 200px;"></a></div>            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+               <ul class="navbar-nav mr-auto">
+                  <li class="nav-item active">
+                     <a class="nav-link" href="{% url 'index1' %}">INICIO</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'health' %}">WEB</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'medicine' %}">VIDEOCLIP</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'client' %}">TUTORA</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'login' %}">INGRESAR</a>
+                  </li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+      <!-- header section end -->
+      <!-- knowledge section end -->
+      <div class="knowledge_section layout_padding margin_90">
+         <div class="container">
+            <div class="knowledge_main">
+               <div class="left_main">
+                  <h1 class="knowledge_taital">Videoclip</h1>
+                  <p class="knowledge_text">Gracias a estos videoclips cada estudiante tendrá la oportunidad de poder asesoraré e informarse de cualquier tipo de trastorno o situación mental que puedan padecer para así tomar orientarlos
+                      y buscar alternativas de apoyo para así darles una solución responsable. </p>
+               </div>
+               <div class="right_main">
+                  <div class="play_icon"><a href="https://youtu.be/kFqYnYbUPpE?si=PouKdAtw-ENrglUy"><img src="{% static 'images\play-icon.png' %}" width="99dx" height="99dx"></a></div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- knowledge section end -->
+      <!-- footer section start -->
+      <div class="footer_section layout_padding">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-3 col-sm-6">
+                  <div class="footer_logo"><a href="index.html"><img src="{% static 'images\Logopsycosfa.jpg' %}" width="190dx" height="190dx" style="border-radius: 200px;"></a></div>                  <h1 class="adderss_text">Contactanos</h1>
+                  <div class="map_icon"><img src="{% static 'images\map-icon.png' %}"><span class="paddlin_left_0">Crr26#12-34</span></div>
+                  <div class="map_icon"><img src="{% static 'images\call-icon.png' %}"><span class="paddlin_left_0">3136486241</span></div>
+                  <div class="map_icon"><img src="{% static 'images\mail-icon.png' %}"><span class="paddlin_left_0">psicosfa@gmail.com</span></div>
+               </div>
+               <div class="col-lg-3 col-sm-6">
+                  <h1 class="adderss_text">Doctora (Laura)</h1>
+                  <div class="hiphop_text_1">Se encuentra en la rama de psicología, en la institución educativa del colegio San Francisco de Asis
+                     colaborando así en el proceso emocional que padece cada estudiante</div>
+               </div>
+               <div class="col-lg-3 col-sm-6">
+                  <h1 class="adderss_text">Página web </h1>
+                  <div class="Useful_text">
+                     Psicosfa es la que cubre una amplia gama de temas relacionados con la psicología, la terapia y el bienestar mental. </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- footer section end -->
+      <!-- copyright section start -->
+      <div class="copyright_section">
+         <div class="container">
+            <p class="copyright_text">2024 "DEPW SOFT" <a href="https://html.design">Especializado en desarrollo de software.</a></p>
+         </div>
+      </div>
+      <!-- copyright section end -->
+      <!-- Javascript files-->
+      <script src="js/jquery.min.js"></script>
+      <script src="js/popper.min.js"></script>
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/jquery-3.0.0.min.js"></script>
+      <script src="js/plugin.js"></script>
+      <!-- sidebar -->
+      <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+      <script src="js/custom.js"></script>
+      <!-- javascript --> 
+      <script src="js/owl.carousel.js"></script>
+      <script src="https:cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.js"></script>
+   </body>
+</html>

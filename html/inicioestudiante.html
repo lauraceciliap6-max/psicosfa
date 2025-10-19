@@ -1,0 +1,10 @@
+{% extends "index_estudiantes.html" %}
+{% load static %}
+
+{% block content %}
+<div style="text-align: left;">
+    <h1>Bienvenido a PSICOSFA Estudiante {{ request.session.nombre|upper  }}</h1>
+    <h4>Consulta Blogs de salud mental y comenta tus inquietudes</h4>
+    <img src="../../../media/imagenesdecorativas/Logopsycosfa.jpg"  style="width: 400px; height: 400px;">
+    </div>
+{% endblock %}

@@ -1,0 +1,172 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <!-- basic -->
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <!-- mobile metas -->
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+      <!-- site metas -->
+      <title>Client</title>
+      <meta name="keywords" content="">
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <!-- bootstrap css -->
+      <link rel="stylesheet" type="text/css" href="{% static 'css\bootstrap.min.css' %}">
+      <!-- style css -->
+      <link rel="stylesheet" type="text/css" href="{% static 'css\style.css' %}">
+      <!-- Responsive-->
+      <link rel="stylesheet" href="{% static 'css\responsive.css' %}">
+      <!-- fevicon -->
+      <link rel="icon" href="{% static 'images\fevicon.png' %}" type="image/gif" />
+      <!-- Scrollbar Custom CSS -->
+      <link rel="stylesheet" href="{% static 'css\jquery.mCustomScrollbar.min.css' %}">
+      <!-- Tweaks for older IEs-->
+      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+      <!-- owl stylesheets --> 
+      <link rel="stylesheet" href="{% static 'css\owl.carousel.min.css' %}">
+      <link rel="stylesheet" href="{% static 'css\owl.theme.default.min.css' %}">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+   </head>
+   <body>
+      <!-- header section start -->
+      <div class="header_section">
+         <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="footer_logo"><a href="index.html"><img src="{% static 'images\Logopsycosfa.jpg' %}" width="190dx" height="190dx" style="border-radius: 200px;"></a></div>            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+               <ul class="navbar-nav mr-auto">
+                  <li class="nav-item active">
+                     <a class="nav-link" href="{% url 'index1' %}">INICIO</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'health' %}">WEB</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'medicine' %}">VIDEOCLIP</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'client' %}">TUTORA</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="{% url 'login' %}">INGRESAR</a>
+                  </li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+      <!-- header section end -->
+      <!-- client section start -->
+      <div class="client_section layout_padding">
+         <div id="my_slider" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+               <div class="carousel-item active">
+                  <div class="container">
+                     <h1 class="client_taital">LAURA ISABEL GARCÍA VELASCO.</h1>
+                     <p class="client_text">Rama: Psicología.</p>
+                     <div class="client_section_2">
+                        <div class="client_left">
+                           <div><img src="{% static 'images\client-img.png' %}" class="client_img"></div>
+                        </div>
+                        <div class="client_right">Institución: (San Francisco de Asis)</h3>
+                           <p class="lorem_text">VISIÓN: Creamos un ambiente inclusivo donde los estudiantes adquieran un profundo entendimiento de la mente humana y sus complejidades, desarrollando habilidades 
+                              prácticas para ayudar al individuo a alcanzar su máxima potencia emocional y mental de una sociedad diversa y en constante cambio.</p>
+                           <div class="quote_icon"><img src="{% static 'images\quote-icon.png' %}"></div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="container">
+                     <h1 class="client_taital">Institución: (San Francisco de Asis)</h1>
+                     <p class="client_text">Psicología</p>
+                     <div class="client_section_2">
+                        <div class="client_left">
+                           <div><img src="{% static 'images\img-8.png' %}" class="client_img"></div>
+                        </div>
+                        <div class="client_right">
+                           <h3 class="distracted_text">PSICOSFA</h3>
+                           <p class="lorem_text">El mundo de la psicología y el bienestar personal en un solo click. En PSICOSFA, nos especializamos en ofrecerte información sobre todos los temas relacionados con nuestra mente y nuestro ánimo para que, así, puedas disfrutar de una vida más plena y satisfactoria. Te ofrecemos una amplia variedad de artículos relacionados con la salud mental 
+                              y emocional para que aprendas más sobre ti mismo y para que puedas superar cualquier condición que te preocupe o que quieras mejorar.</p>
+                           <div class="quote_icon"><img src="{% static 'images\quote-icon.png' %}"></div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="container">
+                     <h1 class="client_taital">Institución: (San Francisco de Asis)</h1>
+                     <p class="client_text">Psicología</p>
+                     <div class="client_section_2">
+                        <div class="client_left">
+                           <div><img src="{% static 'images\img-6.png' %}" class="client_img"></div>
+                        </div>
+                        <div class="client_right">
+                           <h3 class="distracted_text">PSICOSFA</h3>
+                           <p class="lorem_text">Nuestra meta es que puedas resolver cualquier cuestión relacionada con tu bienestar emocional y mental para que, así, puedas apostar por vivir una vida más tranquila y equilibrada.
+
+                              En nuestro programa web, te ayudaremos a que puedas aclarar tus dudas, despejar tu mente y mejorar tu calidad de vida.</p>
+                           <div class="quote_icon"><img src="{% static 'images\quote-icon.png' %}"></div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <a class="carousel-control-prev" href="#my_slider" role="button" data-slide="prev">
+            <i class="fa fa-long-arrow-left" style="font-size:24px; padding-top: 4px;"></i>
+            </a>
+            <a class="carousel-control-next" href="#my_slider" role="button" data-slide="next">
+            <i class="fa fa-long-arrow-right" style="font-size:24px; padding-top: 4px;"></i>
+            </a>
+         </div>
+      </div>
+      <!-- client section end -->
+      <!-- footer section start -->
+      <div class="footer_section layout_padding">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-3 col-sm-6">
+                  <div class="footer_logo"><a href="index.html"><img src="{% static 'images\Logopsycosfa.jpg' %}" width="190dx" height="190dx" style="border-radius: 200px;"></a></div>                  <h1 class="adderss_text">Contactanos</h1>
+                  <div class="map_icon"><img src="{% static 'images\map-icon.png' %}"><span class="paddlin_left_0">Crr26#12-34</span></div>
+                  <div class="map_icon"><img src="{% static 'images\call-icon.png' %}"><span class="paddlin_left_0">3136486241</span></div>
+                  <div class="map_icon"><img src="{% static 'images\mail-icon.png' %}"><span class="paddlin_left_0">psicosfa@gmail.com</span></div>
+               </div>
+               <div class="col-lg-3 col-sm-6">
+                  <h1 class="adderss_text">Doctora (Laura)</h1>
+                  <div class="hiphop_text_1">Se encuentra en la rama de psicología, en la institución educativa del colegio San Francisco de Asis
+                     colaborando así en el proceso emocional que padece cada estudiante</div>
+               </div>
+               <div class="col-lg-3 col-sm-6">
+                  <h1 class="adderss_text">Página web </h1>
+                  <div class="Useful_text">
+                     psicosfa es la que cubre una amplia gama de temas relacionados con la psicología, la terapia y el bienestar mental. </div>
+                  </div>
+               
+            </div>
+         </div>
+      </div>
+      <!-- footer section end -->
+      <!-- copyright section start -->
+      <div class="copyright_section">
+         <div class="container">
+            <p class="copyright_text">2024 "DEPW SOFT" <a href="https://html.design">Especializado en desarrollo de software.</a></p>
+         </div>
+      </div>
+      <!-- copyright section end -->
+      <!-- Javascript files-->
+      <script src="js/jquery.min.js"></script>
+      <script src="js/popper.min.js"></script>
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/jquery-3.0.0.min.js"></script>
+      <script src="js/plugin.js"></script>
+      <!-- sidebar -->
+      <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+      <script src="js/custom.js"></script>
+      <!-- javascript --> 
+      <script src="js/owl.carousel.js"></script>
+      <script src="https:cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.js"></script>
+   </body>
+</html>
