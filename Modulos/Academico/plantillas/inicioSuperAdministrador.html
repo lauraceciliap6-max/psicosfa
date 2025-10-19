@@ -1,0 +1,10 @@
+{% extends "index_superadmin.html" %}
+{% load static %}
+
+{% block content %}
+<div style="text-align: left;">
+    <h1>Bienvenido a PSICOSFA Super Administrador {{ request.session.nombre|upper  }}</h1>
+    <h4>Genera nuevos administradores y manten a tu personal ordenado</h4>
+    <img src="../../../media/imagenesdecorativas/Logopsycosfa.jpg"  style="width: 400px; height: 400px;">
+    </div>
+{% endblock %}

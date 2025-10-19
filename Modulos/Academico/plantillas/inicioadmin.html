@@ -1,0 +1,12 @@
+{% extends "index.html" %}
+{% load static %}
+
+{% block content %}
+<div style="text-align: left;">
+<h1>Bienvenido a PSICOSFA Administrador {{ request.session.nombre|upper  }}</h1>
+<h4>Vive una gran experiencia en tu programa, ordena correctamente cada cita y ayuda a mas pacientes</h4>
+<img src="../../../media/imagenesdecorativas/Logopsycosfa.jpg"  style="width: 400px; height: 400px;">
+</div>
+
+
+{% endblock %}

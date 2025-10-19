@@ -1,0 +1,13 @@
+usuarios del proyecto:
+Administradores:
+Usuario:mari Contraseña:123
+Usuario:ian Contraseña:123
+
+Docentes:
+Usuario:ismael Contraseña:1234
+Usuario:jcjaramillo Contraseña:123
+Estudiantes:
+Usuario:sara Contraseña:123
+Usuario:lau Contraseña:l14
+SuperAdministradores:
+Usuario: JH Criollo Contraseña:123
